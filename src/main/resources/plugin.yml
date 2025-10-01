@@ -1,0 +1,12 @@
+name: Уеба 337
+version: 1.0.0
+main: org.debianrose.dartloader.yeba
+api: 1.0.0
+description: Loader for Dart plugins in Nukkit
+author: debianrose
+
+commands:
+  dart:
+    description: Dart plugin management
+    usage: "/dart <reload|list>"
+    permission: dartloader.admin
